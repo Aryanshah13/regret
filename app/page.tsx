@@ -14,6 +14,7 @@ export default function Home() {
   const [floatingHearts, setFloatingHearts] = useState<Array<{ id: number; left: number; delay: number }>>([])
   const [showLovePopup, setShowLovePopup] = useState(true)
   const [musicStarted, setMusicStarted] = useState(false)
+  const [isPlaying, setIsPlaying] = useState(false)
   const audioRef = useRef<HTMLAudioElement>(null)
 
   useEffect(() => {
@@ -60,6 +61,18 @@ export default function Home() {
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
+
+  const toggleMusic = () => {
+    if (audioRef.current) {
+      if (isPlaying) {
+        audioRef.current.pause()
+        setIsPlaying(false)
+      } else {
+        audioRef.current.play()
+        setIsPlaying(true)
+      }
+    }
+  }
 
   const openWhenMessages = {
     tired: "When you&apos;re tired, you don&apos;t have to be strong — just rest, breathe, and let me be the one who holds you for a while and come to me and hug me. 🤍",
@@ -149,9 +162,26 @@ export default function Home() {
   return (
     <main className="relative overflow-x-hidden">
       {/* Background Music */}
-      <audio ref={audioRef} loop autoPlay>
+      <audio ref={audioRef} loop autoPlay onPlay={() => setIsPlaying(true)} onPause={() => setIsPlaying(false)}>
         <source src="/tum-hi-ho.mp3" type="audio/mpeg" />
       </audio>
+
+      {/* Music Control Button */}
+      <button
+        onClick={toggleMusic}
+        className="fixed bottom-8 right-8 z-50 bg-pink-500 hover:bg-pink-600 text-white p-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110 active:scale-95"
+        aria-label="Toggle music"
+      >
+        {isPlaying ? (
+          <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zM7 8a1 1 0 012 0v4a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v4a1 1 0 102 0V8a1 1 0 00-1-1z" />
+          </svg>
+        ) : (
+          <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" />
+          </svg>
+        )}
+      </button>
 
       {/* I Love You Popup */}
       {showLovePopup && (
