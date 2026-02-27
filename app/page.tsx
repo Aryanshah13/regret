@@ -58,13 +58,14 @@ export default function Home() {
       document.removeEventListener('click', handleInteraction)
       document.removeEventListener('touchstart', handleInteraction)
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   const openWhenMessages = {
-    tired: "When you’re tired, you don’t have to be strong — just rest, breathe, and let me be the one who holds you for a while and come to me and hug me. 🤍",
-    fight: "Even when we fight and everything feels heavy, just remember I’m on your side — I don’t want to win against you, I just want us to understand each other, fix what hurts, and keep choosing each other because losing you is not what I can afford to do. 🤍.",
-    doubt: "When you start doubting us, just remember how many times we’ve still chosen each other — this may not be perfect, but it’s real, and real love isn’t about never struggling, it’s about not walking away, and I’m not going anywhere… I’m staying. 🤍.",
-    miss: "When you miss me, just close your eyes and feel me there, because distance is only temporary, but what we have is forever, and until I’m beside you again, just know you’re always in my heart. 🤍."
+    tired: "When you&apos;re tired, you don&apos;t have to be strong — just rest, breathe, and let me be the one who holds you for a while and come to me and hug me. 🤍",
+    fight: "Even when we fight and everything feels heavy, just remember I&apos;m on your side — I don&apos;t want to win against you, I just want us to understand each other, fix what hurts, and keep choosing each other because losing you is not what I can afford to do. 🤍.",
+    doubt: "When you start doubting us, just remember how many times we&apos;ve still chosen each other — this may not be perfect, but it&apos;s real, and real love isn&apos;t about never struggling, it&apos;s about not walking away, and I&apos;m not going anywhere… I&apos;m staying. 🤍.",
+    miss: "When you miss me, just close your eyes and feel me there, because distance is only temporary, but what we have is forever, and until I&apos;m beside you again, just know you&apos;re always in my heart. 🤍."
   }
 
   const handleYesClick = () => {
@@ -100,11 +101,11 @@ export default function Home() {
     setYesMessage("You just made my forever easier.")
     
     setTimeout(() => {
-      setYesMessage("One day, I'll ask you this again… But with a ring. 💍")
+      setYesMessage("One day, I&apos;ll ask you this again… But with a ring. 💍")
     }, 5000)
 
     setTimeout(() => {
-      setYesMessage("And that time… it won't be a website.")
+      setYesMessage("And that time… it won&apos;t be a website.")
     }, 10000)
   }
 
@@ -116,7 +117,7 @@ export default function Home() {
       setHeadingText("Are you sure? Think properly 😌")
       moveButton()
     } else if (newCount === 2) {
-      setHeadingText("That didn't feel right 👀")
+      setHeadingText("That didn&apos;t feel right 👀")
       moveButton()
     } else if (newCount === 3) {
       setHeadingText("Wrong option madam 😤")
@@ -130,7 +131,7 @@ export default function Home() {
       }, 5000)
 
       setTimeout(() => {
-        setNoMessage("Even if you press no 100 times… I'll still choose you.")
+        setNoMessage("Even if you press no 100 times… I&apos;ll still choose you.")
       }, 10000)
     }
   }
@@ -188,7 +189,7 @@ export default function Home() {
             In a world where everything tried to pull us apart… I still choose you.
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed font-light">
-            Not because it's easy. But because you're worth every difficult day.
+            Not because it&apos;s easy. But because you&apos;re worth every difficult day.
           </p>
         </div>
         
@@ -204,7 +205,7 @@ export default function Home() {
       <section className="relative min-h-[70vh] flex items-center justify-center px-4 md:px-6 py-12 md:py-16 z-10">
         <div className="max-w-3xl fade-in-up">
           <p className="text-lg sm:text-xl md:text-2xl text-gray-700 leading-relaxed font-light text-center">
-            These past few days weren't easy. We argued. We misunderstood. We got hurt. But even in the middle of anger, I never imagined my life without you. That's when I understood something — love isn't about never fighting. It's about never giving up.
+            These past few days weren&apos;t easy. We argued. We misunderstood. We got hurt. But even in the middle of anger, I never imagined my life without you. That&apos;s when I understood something — love isn&apos;t about never fighting. It&apos;s about never giving up.
           </p>
         </div>
       </section>
@@ -213,7 +214,7 @@ export default function Home() {
       <section className="relative min-h-[70vh] flex items-center justify-center px-4 md:px-6 py-12 md:py-16 z-10">
         <div className="max-w-3xl fade-in-up">
           <p className="text-lg sm:text-xl md:text-2xl text-gray-700 leading-relaxed font-light text-center">
-            When we fight, I don't want to win. I want to understand you. I want us — not my ego — to win. I don't want perfect love. I want real love. The kind that survives bad days.
+            When we fight, I don&apos;t want to win. I want to understand you. I want us — not my ego — to win. I don&apos;t want perfect love. I want real love. The kind that survives bad days.
           </p>
         </div>
       </section>
