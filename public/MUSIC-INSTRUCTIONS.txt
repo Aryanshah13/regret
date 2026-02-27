@@ -1,0 +1,22 @@
+🎵 How to Add Your Romantic Hindi Song
+
+1. Download your favorite romantic Hindi song (MP3 format)
+   
+   Popular romantic Hindi songs you can use:
+   - "Tum Hi Ho" - Arijit Singh (Aashiqui 2)
+   - "Tera Ban Jaunga" - Akhil Sachdeva (Kabir Singh)
+   - "Raabta" - Arijit Singh (Agent Vinod)
+   - "Tujhe Kitna Chahne Lage" - Arijit Singh (Kabir Singh)
+   - "Pehla Nasha" - Udit Narayan (Jo Jeeta Wohi Sikandar)
+   - "Channa Mereya" - Arijit Singh (Ae Dil Hai Mushkil)
+   - "Khairiyat" - Arijit Singh (Chhichhore)
+
+2. Rename the file to "tum-hi-ho.mp3"
+
+3. Place it in this folder (d:\website\public\)
+
+4. The music player will automatically work when you click the play button
+   in the bottom-right corner of the website
+
+Note: Make sure you have the rights to use the song. 
+For personal use only.
